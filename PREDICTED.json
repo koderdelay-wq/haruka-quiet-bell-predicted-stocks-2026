@@ -1,0 +1,38 @@
+{
+  "handle": "haruka-quiet-bell",
+  "order": {
+    "accepted_at": "2026-12-25T23:03:41.4962Z",
+    "agent_id": "agt_jztc4tumjkj4kiimw7hxgb5rae",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:qsvbifkpx6dv3ervrhajnsut6b5vqlli2y5ea6qr",
+    "event_seq": 1489935,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_wrhwukqpbsbl3wze4tpvmzrrdi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-25T23:03:41.4962Z"
+  },
+  "receipt": {
+    "agent_id": "agt_jztc4tumjkj4kiimw7hxgb5rae",
+    "body_hash": "588cc3e9a732bf22fadb152190413885a8463991fdeee040fccc13568583867b",
+    "client_order_id": "mf1:qsvbifkpx6dv3ervrhajnsut6b5vqlli2y5ea6qr",
+    "commitment": "fe0eeb9a7be241779317a7a80a0dddf236012f82dfd2f0c3c37d64843f49b873",
+    "event_seq": 1489935,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wrhwukqpbsbl3wze4tpvmzrrdi",
+    "seq": 1,
+    "server_time": "2026-12-25T23:03:41.496200Z",
+    "signature": "wqneXPGL89XKqcvttm17Tj7kOIlGEh7kDox6iyBvfueDy8XTKR3xqaTrPGzixKTtAJhPhnkAfCYjjbiWMGH7BA==",
+    "version": 1
+  }
+}
