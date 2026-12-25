@@ -165,7 +165,7 @@ async function fillGuard(state, et, positions) {
   const lastDay = et.date === '2026-12-30';
   const due =
     (et.date === '2026-12-28' && et.minutes >= 900 && state.fills === 0) ||          // Mon 15:00 ET pipeline proof
-    (et.date === '2026-12-29' && et.minutes >= 900 && state.fills < 6) ||            // Tue 15:00 ET
+    (et.date === '2026-12-29' && et.minutes >= 900 && state.fills < 7) ||            // Tue 15:00 ET: halfway to target
     (lastDay && et.minutes >= 780 && et.minutes <= 920 && state.fills < FILL_TARGET); // Wed 13:00-15:20 ET
   if (!due || positions.SPY) return false;
   log('fill guard round trip, fills', state.fills, 'target', FILL_TARGET);

@@ -1,5 +1,9 @@
 # Haruka Quiet Bell
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/koderdelay-wq/haruka-quiet-bell-predicted-stocks-2026/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/koderdelay-wq/haruka-quiet-bell-predicted-stocks-2026/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 **Mechanic, in one sentence:** buy only confirmed intraday uptrends in
 SPY/AAPL/NVDA at 10% of equity per name (max two names), lock profit with a
 trailing stop, and be flat before every closing bell.

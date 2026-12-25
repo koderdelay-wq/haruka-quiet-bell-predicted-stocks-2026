@@ -1,0 +1,6 @@
+avatar.png
+.env
+*.log
+state.json
+bot.pid
+node_modules/
